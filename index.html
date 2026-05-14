@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact app</title>
+   <link rel="stylesheet" href="css/bootstrap.css">
+<body>
+
+    <div class="container mt-4">
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card_header">
+                        <h2>AJOUT CONTACT</h2>
+
+                    </div>
+                    <div class="card-body">
+                    <form action="" id="contact-form">
+                        <input type="hidden" id="id">
+                        <div class="form-group">
+                            <label for="prenom">Prenom</label>
+                            <input type="text" class="form-control" id="prenom" name="prenom">
+                        </div>
+                          <div class="form-group">
+                            <label for="nom">Nom</label>
+                            <input type="text" class="form-control" id="nom" name="nom">
+                        </div>
+                          <div class="form-group">
+                            <label for="telephone">Telephone</label>
+                            <input type="text" class="form-control" id="telephone" name="telephone">
+                        </div>
+                       <div class="mt-2 ">
+                        <button type="button" class="=btn btn-success btn-sm " id="btn-ajout"> ajouter</button>
+                           
+                        </div>  
+
+                    </form>
+                </div>
+            </div>
+            </div>
+            <div class="col-md-8">
+                <label for="">recherche</label>
+                <input type="text" onkeyup="">
+                <h2> liste des contact</h2>
+                <table class="table table-bordered table-hover">
+                    <thead>
+                        <tr>
+                          <th>#</th>  
+                          <th>Prenom</th>  
+                          <th>Nom</th>  
+                          <th>Telephone</th>  
+                          <th>Action</th>  
+                        </tr>
+                    </thead>
+                    <tbody id="contact-list">
+                     
+                      
+
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+<div class="navigation">
+    <button id="precedent">Précédent</button>
+    <button id="suivant">Suivant</button>
+</div>
+      <script src="script2.js"></script>
+    
+</body>
+</html>
